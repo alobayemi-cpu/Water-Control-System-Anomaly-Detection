@@ -1,0 +1,71 @@
+Scenario,Level_pct,Setpoint_pct,Control_Signal_pct,Scenario_Label,Learned_Threshold,Command_Anomaly,Safety_Policy_Warning,Combined_Alert
+Normal operation,50.10958241942239,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,49.97555137590082,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,50.14343916796455,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,50.07894721162375,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,49.83767093915506,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,50.190248940654705,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,50.10445588079614,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,50.11442572211078,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,49.85124545307022,50,15.0,No policy violation,16.602784820200004,False,False,False
+Normal operation,49.98015437515823,50,15.0,No policy violation,16.602784820200004,False,False,False
+"High water, low pump",96.94831920969304,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.17070599553944,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.05754604803226,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.12910464530833,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",96.97736567953093,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",96.89089548871391,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.02183391480634,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",96.82552690244167,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.13105246879704,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, low pump",97.05266575964883,90,15.0,No policy violation,20.683017204200002,False,False,False
+"High water, excessive pump",98.10323509603415,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",97.94181038725195,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",98.18827920975797,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",98.15724844852888,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",98.11135339882951,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",97.87785548314079,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",97.98668840149081,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",97.81752150631489,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",97.86171579682701,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, excessive pump",98.07321958129698,90,50.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",97.09790486236312,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",97.18700389297368,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.93033014325526,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.94818388241394,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.98782232451032,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.87578854363372,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.85196860213419,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.99028197049037,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",96.89076373962035,90,22.0,Policy violation,20.683017204200002,True,True,True
+"High water, moderate pump",97.067925597873,90,22.0,Policy violation,20.683017204200002,True,True,True
+"Normal water, excessive pump",49.97486076754893,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",50.13307127842314,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",50.0801060408009,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",49.92494665655282,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",50.13290392055808,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",50.12190574299872,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",49.95499135161207,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",49.9153312415721,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",50.07299820158999,50,90.0,No policy violation,16.602784820200004,True,False,True
+"Normal water, excessive pump",49.855900993443726,50,90.0,No policy violation,16.602784820200004,True,False,True
+Near-high-water operation,93.87996328099004,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,93.8029449079004,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,94.11476975100085,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,94.06594034263681,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,94.08206615145053,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,94.11229161240878,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,93.98356631021534,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,94.02749647838115,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,93.85591879925106,90,19.0,No policy violation,20.683017204200002,False,False,False
+Near-high-water operation,93.84581202941439,90,19.0,No policy violation,20.683017204200002,False,False,False
+"High water, near-normal pump",96.06736118471619,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",95.98843848245725,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",96.02609444259248,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",96.10599954296642,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",96.05388732800023,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",96.0214317602632,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",96.02368286429817,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",95.92158003922505,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",95.81232713382718,90,20.5,Policy violation,20.683017204200002,False,True,True
+"High water, near-normal pump",95.97468695569295,90,20.5,Policy violation,20.683017204200002,False,True,True

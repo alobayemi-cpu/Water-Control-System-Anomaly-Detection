@@ -1,0 +1,2 @@
+Test_Observations,Simulated_Manipulations,True_Positives,False_Negatives,False_Positives,True_Negatives,Recall_Percent,Precision_Percent,F1_Percent,False_Positive_Rate_Percent,Safety_Policy_Warnings
+9180,100,100,0,51,9029,100.0,66.23,79.68,0.562,0

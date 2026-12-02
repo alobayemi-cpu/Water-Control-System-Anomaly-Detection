@@ -1,0 +1,48 @@
+
+ICS WATER CONTROL COMMAND DETECTION
+EXPERIMENTAL RESULTS SUMMARY
+
+DATA:
+Selected experiment: Baseline_50pct.csv
+Total observations: 30,600
+Training observations: 21,420
+Testing observations: 9,180
+Training and testing separated within each setpoint.
+
+METHOD:
+Setpoint-aware statistical threshold detection.
+99th percentile of training pump signals.
+Additional hypothetical physical-safety policy.
+
+SIMULATED EXPERIMENT:
+100 held-out observations had their pump commands
+replaced with 90%.
+
+RESULTS:
+True positives: 100
+False negatives: 0
+False positives: 51
+True negatives: 9,029
+Detection rate: 100%
+Precision: 66.23%
+F1-score: 79.68%
+False-positive rate: 0.562%
+
+COMMAND-STRENGTH EXPERIMENT:
+20% replacement: 91% detection
+25% replacement: 100% detection
+40% replacement: 100% detection
+90% replacement: 100% detection
+
+COMBINED MONITORING:
+Statistical alerts: 151
+Safety-policy warnings: 0
+Combined alerts: 151
+
+LIMITATIONS:
+Manipulations were synthetic, not confirmed attacks.
+No physical tank response was simulated.
+Safety thresholds were assumed, not certified.
+Baseline observations were not independently
+labeled for physical safety.
+Results reflect the selected experimental setup.

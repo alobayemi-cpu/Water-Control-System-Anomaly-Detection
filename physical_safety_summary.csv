@@ -1,0 +1,8 @@
+Scenario,Observations,Statistical_Alerts,Safety_Policy_Alerts,Combined_Alerts
+"High water, excessive pump",10,10,10,10
+"High water, low pump",10,0,0,0
+"High water, moderate pump",10,10,10,10
+"High water, near-normal pump",10,0,10,10
+Near-high-water operation,10,0,0,0
+Normal operation,10,0,0,0
+"Normal water, excessive pump",10,10,0,10

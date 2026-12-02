@@ -1,0 +1,5 @@
+Injected_Pump_Signal,Selected_Observations,Detected,Not_Detected,Detection_Rate_Percent
+20,100,91,9,91.0
+25,100,100,0,100.0
+40,100,100,0,100.0
+90,100,100,0,100.0
